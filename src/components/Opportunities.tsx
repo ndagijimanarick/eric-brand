@@ -9,9 +9,8 @@ const Opportunities = () => {
         "Network engineering",
         "Telecommunications systems",
         "Wireless network installation",
-        "IT support",
-        "Help desk",
-      ],
+        "IT Help desk support",
+        "Cybersecurity enthusiast",      ],
     },
     {
       icon: BarChart3,

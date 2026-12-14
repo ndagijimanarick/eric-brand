@@ -8,11 +8,11 @@ const Skills = () => {
     },
     {
       category: "Data Analytics & Scientific Computing",
-      skills: ["Pandas", "NumPy", "Matplotlib", "Jupyter", "TensorFlow", "Microsoft Excel"],
+      skills: ["Pandas", "NumPy", "Matplotlib", "Jupyter", "TensorFlow", "Microsoft Excel", "Spyeder", "Google Colab"],
     },
     {
       category: "Web & Software Development",
-      skills: ["HTML5", "CSS3", "Django", "Node.js", "React"],
+      skills: ["HTML5", "CSS3", "Django", "React"],
     },
     {
       category: "Database Management",

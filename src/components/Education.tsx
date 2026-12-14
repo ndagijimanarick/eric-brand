@@ -1,4 +1,4 @@
-import { GraduationCap, BookOpen, Award } from "lucide-react";
+import { GraduationCap, BookOpen, Award, ShieldCheck, Network, BarChart3 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 
 const Education = () => {
@@ -18,6 +18,27 @@ const Education = () => {
       description:
         "Strong quantitative and analytical secondary diploma specializing in mathematics, physics, and computer science.",
       icon: Award,
+    },
+  ];
+
+  const certifications = [
+    {
+      title: "Forward Edge Cybersecurity Bootcamp 5.0",
+      issuer: "Forward Edge Consulting Limited",
+      credentialType: "Certificate of Participation",
+      icon: ShieldCheck,
+    },
+    {
+      title: "Networking Basics",
+      issuer: "Cisco Networking Academy",
+      credentialType: "Certificate of Course Completion",
+      icon: Network,
+    },
+    {
+      title: "Introduction to Data Science",
+      issuer: "Cisco Networking Academy",
+      credentialType: "Certificate of Course Completion",
+      icon: BarChart3,
     },
   ];
 
@@ -54,9 +75,9 @@ const Education = () => {
   return (
     <section id="education" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title text-center">Education &amp; Continuous Development</h2>
+        <h2 className="section-title text-center">Education &amp; Certifications</h2>
         <p className="section-subtitle text-center">
-          Academic credentials and ongoing technical specialization
+          Academic credentials, verified certifications, and ongoing technical specialization
         </p>
 
         <div className="max-w-5xl mx-auto space-y-10">
@@ -82,6 +103,32 @@ const Education = () => {
                 </div>
               </div>
             ))}
+          </div>
+
+          {/* Certifications */}
+          <div>
+            <h3 className="text-2xl font-semibold mb-6 gradient-text">Certifications</h3>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {certifications.map((cert, index) => (
+                <div
+                  key={index}
+                  className="bg-card p-6 rounded-xl shadow-md border border-border card-interactive"
+                >
+                  <div className="flex items-start gap-3">
+                    <div className="w-11 h-11 gradient-bg rounded-lg flex items-center justify-center flex-shrink-0">
+                      <cert.icon className="w-5 h-5 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold mb-1">{cert.title}</h4>
+                      <p className="text-sm text-muted-foreground">{cert.issuer}</p>
+                      <p className="text-xs text-primary font-medium mt-1.5">
+                        {cert.credentialType}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
 
           {/* Academic Interests & Continuous Learning */}
